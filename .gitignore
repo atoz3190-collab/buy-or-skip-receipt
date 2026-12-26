@@ -1,0 +1,8 @@
+data/
+docs_api_v2.md
+tmp_preview/
+og*-preview.png
+screenshots/
+__pycache__/
+*.pyc
+.DS_Store
