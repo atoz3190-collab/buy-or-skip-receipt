@@ -583,7 +583,7 @@ def dashed(draw, x0, y, x1, fill="#CFC8BC", width=2, dash=10, gap=8):
         x += dash + gap
 
 
-def make_og(out: Path, title, lines_sub, bottom, tag, small_top="SALE OR SKIP · HEAT RECEIPT · SOURCE: GENRANK.COM 2026-53"):
+def make_og(out: Path, title, lines_sub, bottom, tag, small_top="BUY OR SKIP · HEAT RECEIPT · SOURCE: GENRANK.COM 2026-53"):
     W, H = 1200, 630
     DESK, PAPER, INK, MUTED, RED, SOFT = "#EAE6DF", "#FAF8F3", "#1A1A18", "#5C5953", "#B83227", "#CFC8BC"
     img = Image.new("RGB", (W, H), DESK)
@@ -640,7 +640,7 @@ def build_index():
     <h1 class="hero-title">내 돈 쓰기 전,<br><span class="pen">AI가 1등이라던</span><br>그 이름.</h1>
     <p class="hero-lede">다섯 번 고르면, 열감지 영수증 한 장에 정산됩니다. AI 6곳이 1위로 민 이름과 내가 고른 이름, 얼마나 겹칠까요.</p>
     <div class="hero-foot">
-      <span class="pen-note">오른쪽 영수증에서 1라운드부터 바로</span>
+      <span class="pen-note">영수증에서 1라운드부터 바로</span>
       <span class="foot-mono">5 ROUNDS · 1 RECEIPT</span>
     </div>
   </div>
@@ -650,7 +650,7 @@ def build_index():
       <div class="receipt-in">
         <div class="receipt-head">
           <div class="r-brand">살까 말까 영수증</div>
-          <div class="r-sub">SALE OR SKIP · HEAT RECEIPT</div>
+          <div class="r-sub">BUY OR SKIP · HEAT RECEIPT</div>
         </div>
         <hr class="rule-dash">
         <div class="duel-meta"><span id="roundCount">ROUND 01 / 05</span><span id="roundLabel">커피</span></div>

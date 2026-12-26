@@ -108,17 +108,17 @@ img, svg { max-width: 100%; }
   margin: 20px 0 22px; word-break: keep-all;
 }
 .hero-title .pen {
-  display: inline-block; position: relative; font-style: normal; z-index: 0; white-space: nowrap;
-}
-.hero-title .pen::after {
-  content: ""; position: absolute; z-index: -1; left: -2px; right: -4px; bottom: 5px; height: 7px;
-  background: var(--blue); transform: rotate(-.9deg); opacity: .9;
+  display: inline-block; font-style: normal; white-space: nowrap;
+  /* crisp rule below the glyphs: padding keeps the bar clear of the descenders
+     and lets the next headline line sit below it with breathing room */
+  border-bottom: 3px solid var(--blue);
+  padding-bottom: .085em;
 }
 .hero-lede { font-size: clamp(17px, 1.55vw, 20px); line-height: 1.62; max-width: 29em; margin: 0; word-break: keep-all; }
 .hero-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 28px; }
 .hero-foot .pen-note {
-  font: 600 14px/1 var(--sans); color: var(--ink); border-bottom: 2px solid var(--blue);
-  padding-bottom: 4px;
+  display: inline-block; font: 600 14px/1.4 var(--sans); color: var(--ink);
+  border-bottom: 2px solid var(--blue); padding-bottom: 5px;
 }
 .hero-foot .foot-mono { font: 500 10.5px/1 var(--mono); letter-spacing: .13em; color: var(--muted); }
 
