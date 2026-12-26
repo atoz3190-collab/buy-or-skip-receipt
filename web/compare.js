@@ -155,7 +155,7 @@
   function setActive(key) {
     if (!byKey[key]) return;
     activeKey = key;
-    var data = byKey[key];
+    var data = Object.assign({ weekLabel: (app.meta && app.meta.weekLabel) || '' }, byKey[key]);
     mountPanel(dyn, data, 'dyn');
     try { window.history.replaceState(null, '', window.location.pathname + '#cat=' + encodeURIComponent(key)); } catch (e) {}
     document.querySelectorAll('.cat-result').forEach(function (li) {
