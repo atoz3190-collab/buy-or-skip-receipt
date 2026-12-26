@@ -152,7 +152,7 @@
         '<div class="receipt-in">' +
           '<div class="result-head print-item" style="--i:0">' +
             '<div class="r-brand">살까 말까 영수증</div>' +
-            '<div class="r-sub">SALE OR SKIP · HEAT RECEIPT · 정산 영수증</div>' +
+            '<div class="r-sub">BUY OR SKIP · HEAT RECEIPT · 정산 영수증</div>' +
           '</div>' +
           '<hr class="rule-ink">' +
           '<div class="result-meta print-item" style="--i:1">' +
@@ -323,7 +323,7 @@
     ctx.fillText('살까 말까 영수증', cx, 104);
     ctx.fillStyle = MUTED; ctx.font = '500 21px ' + MONO;
     if ('letterSpacing' in ctx) ctx.letterSpacing = '4px';
-    ctx.fillText('SALE OR SKIP · HEAT RECEIPT', cx, 184);
+    ctx.fillText('BUY OR SKIP · HEAT RECEIPT', cx, 184);
     if ('letterSpacing' in ctx) ctx.letterSpacing = '0px';
     ctx.fillStyle = INK; ctx.fillRect(xL, 228, contentW, 2);
 
