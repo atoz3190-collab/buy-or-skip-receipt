@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-12-27T13:34:33+09:00",
+  "base": "http://127.0.0.1:45483",
+  "desktop": {
+    "home": {
+      "overflow": 0,
+      "underline": {
+        "penBottom": 254.23,
+        "nextTop": 243.23,
+        "gap": -11,
+        "fontSize": "61.44px",
+        "borderBottom": "3px",
+        "paddingBottom": "5.2224px"
+      },
+      "h1": "AI가 1등이라던\n그 이름, 그냥 사도 될까.",
+      "title": "살까 말까 영수증 — AI 추천 1·2위 격차와 출처 쏠림을 찍는 감사 영수증 (2026-53)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "receipts": 3,
+      "search_top": 485.9,
+      "first_receipt_top": 704.2,
+      "hero_lede": "분야나 브랜드 이름을 넣으면, 1·2위 격차와 AI가 베낀 출처까지 영수증 한 장에 찍힙니다. GenRank.com 2026-53 공개 순위 621개 분야를 교차 분석했습니다.",
+      "quick_chips": [
+        "가장 독식 심한 분야",
+        "가장 박빙인 분야",
+        "출처 쏠림 감사"
+      ],
+      "underline_px": {
+        "gap": 8,
+        "blue_rows": [
+          77,
+          79
+        ],
+        "first_dark_below": 88,
+        "dark_in_band_rows": 0
+      },
+      "underline_gap_px": 8,
+      "receipt_texts": [
+        "70.1%",
+        "0.04점",
+        "61.2%"
+      ]
+    },
+    "search": {
+      "suggestions": [
+        "커피",
+        "커피머신",
+        "모모스커피",
+        "카페 및 베이커리",
+        "스타벅스",
+        "테라로사"
+      ],
+      "url_after_enter": "http://127.0.0.1:45483/compare/#cat=products-food-coffee",
+      "cp_title": "커피 두 후보 정산",
+      "cp_audit": "박빙 1·2위 격차 0.04점 (0.05%) · 1위가 2위의 1.00배",
+      "cp_next": "다음 행동박빙 분야입니다. 사실상 동점이라 2·3위까지 함께 비교해야 합니다. (질문 8개)",
+      "after_pick_B3": "후보 B · 3위 | 테라로사 | 3위 | / 502개 중 | 49.81 | GenRank 점수 | 4주 언급 21회 · 질문 5개"
+    },
+    "compare_invalid": {
+      "title": "‘__no_such_category__’ 분야를 찾지 못했습니다.",
+      "visible": true
+    },
+    "empty_search": {
+      "visible": true,
+      "title": "‘없는분야zzz’라는 이름의 영수증은 없습니다.",
+      "msg": "검색 결과 0건"
+    },
+    "bad_c": {
+      "visible": true,
+      "title": "‘__nope__’ 분야를 찾지 못했습니다."
+    },
+    "bad_p": {
+      "visible": true,
+      "title": "공유 링크의 선택값을 읽지 못했습니다."
+    },
+    "legacy_p_redirect": {
+      "url": "http://127.0.0.1:45483/quiz/?p=01210",
+      "rate": "40%",
+      "lines": 5,
+      "stamp": "반골"
+    },
+    "save": {
+      "cards": 1,
+      "status": "‘에스테틱 및 피부관리샵’ 전표를 저장했습니다. 아래 ‘내 관심 전표’에서 확인하세요.",
+      "pressed": "true",
+      "cards_after_reload": 1
+    },
+    "png_export": {
+      "filename": "살까말까영수증_감사_01_독식.png",
+      "bytes": 181736
+    },
+    "quick_close": {
+      "flash": 1,
+      "msg": "가장 박빙인 분야 영수증으로 이동했습니다."
+    },
+    "audit": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "독식인지, 박빙인지.",
+      "title": "독식 vs 박빙 — 1·2위 격차 감사 리포트 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "count_close": "조건에 맞는 103개 분야 · 전체 621개",
+      "visible_close": 103,
+      "visible_close_coffee": 2,
+      "first_gap_asc": "커피",
+      "hist_bars": 8,
+      "breaking_bad_rows": null
+    },
+    "sources": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "AI가 베낀 출처는\n몇 곳인가.",
+      "title": "AI 인용 출처 쏠림 리포트 — 상위 5개 도메인 61.2% (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "stats": "전체 인용 응답 34,090건 상위 50개 도메인 19,987건 · 58.63% 1위 blog.naver.com 5,386건 · 26.95% 상위 5개 점유율 61.21% 상위 10개 점유율 71.58% HHI · 유효 도메인 1,143.5 · 8.7곳",
+      "model_rows": 12,
+      "brand_rows": 42
+    },
+    "category_coffee": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "커피",
+      "title": "커피 1·2위 격차 0.05% (박빙) — GenRank.com 2026-53 — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "audit_gap": "0.05% 0.04점 차이 · 1위가 2위의 1.00배",
+      "seal": "박빙",
+      "next": "다음 행동 박빙 분야입니다. 사실상 동점이라 2·3위까지 함께 비교해야 합니다. (질문 8개)",
+      "cp_verdict": "사실상 동점 | 점수차 0.04점 · 두 후보 점수차가 큰 쪽의 3% 이내입니다.",
+      "genrank_links": 11,
+      "after_pick_B3": "후보 B · 3위 | 테라로사 | 3위 | / 502개 중 | 49.81 | GenRank 점수 | 4주 언급 21회 · 질문 5개"
+    },
+    "compare": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "둘 중 하나만 산다면.",
+      "title": "두 후보 정산 · 격차 판정과 다음 행동 — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "initial_title": "커피 두 후보 정산",
+      "initial_audit": "박빙 1·2위 격차 0.04점 (0.05%) · 1위가 2위의 1.00배",
+      "next": "다음 행동박빙 분야입니다. 사실상 동점이라 2·3위까지 함께 비교해야 합니다. (질문 8개)",
+      "after_search_title": "호텔 및 숙박 두 후보 정산",
+      "after_search_audit": "박빙 1·2위 격차 2.46점 (3.6%) · 1위가 2위의 1.04배",
+      "after_search_next": "다음 행동박빙 분야입니다. 사실상 동점이라 2·3위까지 함께 비교해야 합니다. (질문 8개)"
+    },
+    "brands": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "대표 브랜드\n30곳 감사 영수증.",
+      "title": "대표 브랜드 30곳 감사 영수증 — 교차 분야·동반 언급·인용 출처 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "rows": 52,
+      "penetration_cards": 4
+    },
+    "entity_coupang": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "쿠팡",
+      "title": "쿠팡 — 쇼핑 앱 및 오픈마켓 1위 · 교차 59개 분야 · GenRank.com 2026-53 — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "tiles": 4,
+      "summary": "홈 분야 1·2위 격차 우세 30.2%  쇼핑 앱 및 오픈마켓 · 1위가 2위의 0.00배 · 격차 미계산  1·2위 정산하기 쇼핑 앱 및 오픈마켓 영수증  교차 분야 침투력 59개 분야  1위 2회 · 3위 안 2회 · 평균 82.2위  최고 1위 쇼핑 앱 및 오픈마켓 · 최저 180위 이너뷰티  홈 분야 4주 순위 추이 1위 → 1위 0  전주 대비 0 · 분야 전체 213 → 198개 "
+    },
+    "quiz": {
+      "overflow": 0,
+      "underline": {
+        "penBottom": 381.2,
+        "nextTop": 369.2,
+        "gap": -12,
+        "fontSize": "68.48px",
+        "borderBottom": "3px",
+        "paddingBottom": "5.8208px"
+      },
+      "h1": "내 돈 쓰기 전,\nAI가 1등이라던\n그 이름.",
+      "title": "5판 대결 — AI 1위와 내 선택 정산 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        1280,
+        800
+      ],
+      "underline_px": {
+        "gap": 9,
+        "blue_rows": [
+          160,
+          162
+        ],
+        "first_dark_below": 172,
+        "dark_in_band_rows": 0
+      },
+      "choices": 3,
+      "round_prompt": "아침 한 잔, 어디 커피를 고를까",
+      "result_rate": "100%",
+      "result_lines": 5
+    },
+    "quiz_invalid_p": {
+      "visible": true,
+      "body": "‘99999’ 값은 이번 주 다섯 라운드 선택값(0~2, 숫자 5자리 · 예: 01210)과 맞지 않습니다. 아래 1라운드부터 새로 시작합니다.",
+      "choices": 3
+    },
+    "404": {
+      "h1": "영수증을 찾지 못했습니다."
+    }
+  },
+  "mobile": {
+    "home": {
+      "overflow": 0,
+      "underline": {
+        "penBottom": 188.45,
+        "nextTop": 181.45,
+        "gap": -7,
+        "fontSize": "38px",
+        "borderBottom": "3px",
+        "paddingBottom": "3.23px"
+      },
+      "h1": "AI가 1등이라던\n그 이름, 그냥 사도 될까.",
+      "title": "살까 말까 영수증 — AI 추천 1·2위 격차와 출처 쏠림을 찍는 감사 영수증 (2026-53)",
+      "viewport": [
+        390,
+        844
+      ],
+      "receipts": 3,
+      "underline_px": {
+        "gap": 5,
+        "blue_rows": [
+          49,
+          51
+        ],
+        "first_dark_below": 57,
+        "dark_in_band_rows": 0
+      },
+      "underline_gap_px": 5
+    },
+    "search": {
+      "suggestions": [
+        "커피",
+        "커피머신",
+        "모모스커피",
+        "카페 및 베이커리",
+        "스타벅스"
+      ],
+      "overflow_after_open": 0
+    },
+    "audit": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "독식인지, 박빙인지.",
+      "title": "독식 vs 박빙 — 1·2위 격차 감사 리포트 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        505,
+        1093
+      ],
+      "hist_bars": 8
+    },
+    "sources": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "AI가 베낀 출처는\n몇 곳인가.",
+      "title": "AI 인용 출처 쏠림 리포트 — 상위 5개 도메인 61.2% (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        583,
+        1262
+      ]
+    },
+    "category_coffee": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "커피",
+      "title": "커피 1·2위 격차 0.05% (박빙) — GenRank.com 2026-53 — 살까 말까 영수증",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "compare": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "둘 중 하나만 산다면.",
+      "title": "두 후보 정산 · 격차 판정과 다음 행동 — 살까 말까 영수증",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "brands": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "대표 브랜드\n30곳 감사 영수증.",
+      "title": "대표 브랜드 30곳 감사 영수증 — 교차 분야·동반 언급·인용 출처 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "entity_coupang": {
+      "overflow": 0,
+      "underline": null,
+      "h1": "쿠팡",
+      "title": "쿠팡 — 쇼핑 앱 및 오픈마켓 1위 · 교차 59개 분야 · GenRank.com 2026-53 — 살까 말까 영수증",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "quiz": {
+      "overflow": 0,
+      "underline": {
+        "penBottom": 251.38,
+        "nextTop": 244.38,
+        "gap": -7,
+        "fontSize": "42px",
+        "borderBottom": "3px",
+        "paddingBottom": "3.57px"
+      },
+      "h1": "내 돈 쓰기 전,\nAI가 1등이라던\n그 이름.",
+      "title": "5판 대결 — AI 1위와 내 선택 정산 (2026-53) — 살까 말까 영수증",
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "interaction_errors": [],
+  "issues": [],
+  "console_error_count": 0,
+  "page_error_count": 0,
+  "passed": true
+}

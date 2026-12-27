@@ -4,9 +4,14 @@
 
   var DATA = window.GENRANK_ROUNDS;
   var ROOT = window.SITE_ROOT || '';
-  if (!DATA) return;
-
   var $ = function (sel) { return document.querySelector(sel); };
+
+  if (!DATA || !DATA.rounds) {
+    var derr = document.getElementById('quizDataError');
+    if (derr) derr.hidden = false;
+    return;
+  }
+
   var intro = $('#intro');
   var resultSection = $('#result');
   var roundCount = $('#roundCount');
@@ -209,8 +214,9 @@
             '</div>' +
             '<p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>' +
             '<ul class="side-links">' +
+              '<li><a href="' + esc(ROOT + 'index.html') + '">감사 영수증 첫 화면</a></li>' +
+              '<li><a href="' + esc(ROOT + 'audit/') + '">전체 격차 리포트</a></li>' +
               '<li><a href="' + esc(ROOT + 'compare/') + '">두 후보를 나란히 정산하기</a></li>' +
-              '<li><a href="' + esc(ROOT + 'index.html#shelves') + '">분야 색인에서 직접 찾기</a></li>' +
               '<li><a href="' + esc(ROOT + 'about/') + '">숫자는 어디서 왔나</a></li>' +
             '</ul>' +
           '</aside>' +
@@ -244,7 +250,7 @@
     resultSection.hidden = true;
     resultSection.innerHTML = '';
     try { window.history.replaceState(null, '', window.location.pathname); } catch (e) {}
-    document.title = DATA.meta.pageTitle || '살까 말까 영수증 — 내 돈 쓰기 전, AI 1위와 내 선택을 정산해 주는 열감지 영수증';
+    document.title = DATA.meta.pageTitle || '5판 대결 — 살까 말까 영수증';
     renderRound(0);
     window.scrollTo(0, 0);
   }
@@ -462,10 +468,18 @@
   function init() {
     var params = new URLSearchParams(window.location.search);
     var p = params.get('p');
-    if (p && /^[0-9]{5}$/.test(p)) {
-      var choices = p.split('').map(function (ch) { return Number(ch); });
-      var valid = choices.every(function (ci, i) { return ci >= 0 && ci < DATA.rounds[i].candidates.length; });
-      if (valid) { showResult(choices, { animate: false, shared: true }); return; }
+    if (p !== null) {
+      if (/^[0-9]{5}$/.test(p)) {
+        var choices = p.split('').map(function (ch) { return Number(ch); });
+        var valid = choices.every(function (ci, i) { return ci >= 0 && ci < DATA.rounds[i].candidates.length; });
+        if (valid) { showResult(choices, { animate: false, shared: true }); return; }
+      }
+      var le = document.getElementById('quizLinkError');
+      var lb = document.getElementById('quizLinkErrorBody');
+      if (le) le.hidden = false;
+      if (lb) {
+        lb.textContent = '‘' + String(p).slice(0, 24) + '’ 값은 이번 주 다섯 라운드 선택값(0~2, 숫자 5자리 · 예: 01210)과 맞지 않습니다. 아래 1라운드부터 새로 시작합니다.';
+      }
     }
     renderRound(0);
   }

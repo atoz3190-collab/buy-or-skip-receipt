@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>설명서 · 데이터 출처와 계산 방식 — 살까 말까 영수증</title>
-<meta name="description" content="《살까 말까 영수증》의 데이터 출처·측정 주 2026-53·API v2 사용 경로·AI 일치율 계산 방식·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
+<meta name="description" content="《살까 말까 영수증》 v2의 데이터 출처·측정 주 2026-53·교차 분석 지표 계산식·API v2 사용 경로(34회)·빈 결과와 오류 처리·반응형 검증·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://atoz3190-collab.github.io/buy-or-skip-receipt/about/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="살까 말까 영수증">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="설명서 · 데이터 출처와 계산 방식 — 살까 말까 영수증">
-<meta property="og:description" content="《살까 말까 영수증》의 데이터 출처·측정 주 2026-53·API v2 사용 경로·AI 일치율 계산 방식·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
+<meta property="og:description" content="《살까 말까 영수증》 v2의 데이터 출처·측정 주 2026-53·교차 분석 지표 계산식·API v2 사용 경로(34회)·빈 결과와 오류 처리·반응형 검증·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
 <meta property="og:url" content="https://atoz3190-collab.github.io/buy-or-skip-receipt/about/">
 <meta property="og:image" content="https://atoz3190-collab.github.io/buy-or-skip-receipt/assets/og/about.png">
 <meta property="og:image:width" content="1200">
@@ -19,19 +19,20 @@
 <meta property="og:image:alt" content="설명서 · 데이터 출처와 계산 방식 — 살까 말까 영수증">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="설명서 · 데이터 출처와 계산 방식 — 살까 말까 영수증">
-<meta name="twitter:description" content="《살까 말까 영수증》의 데이터 출처·측정 주 2026-53·API v2 사용 경로·AI 일치율 계산 방식·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
+<meta name="twitter:description" content="《살까 말까 영수증》 v2의 데이터 출처·측정 주 2026-53·교차 분석 지표 계산식·API v2 사용 경로(34회)·빈 결과와 오류 처리·반응형 검증·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.">
 <meta name="twitter:image" content="https://atoz3190-collab.github.io/buy-or-skip-receipt/assets/og/about.png">
+<meta name="theme-color" content="#EAE6DF">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "설명서 — 살까 말까 영수증", "url": "https://atoz3190-collab.github.io/buy-or-skip-receipt/about/", "inLanguage": "ko-KR", "dateModified": "2026-12-27", "description": "《살까 말까 영수증》의 데이터 출처·측정 주 2026-53·API v2 사용 경로·AI 일치율 계산 방식·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "살까 말까 영수증", "item": "https://atoz3190-collab.github.io/buy-or-skip-receipt/"}, {"@type": "ListItem", "position": 2, "name": "설명서", "item": "https://atoz3190-collab.github.io/buy-or-skip-receipt/about/"}]}, {"@type": "AboutPage", "name": "설명서 — 살까 말까 영수증", "url": "https://atoz3190-collab.github.io/buy-or-skip-receipt/about/", "inLanguage": "ko-KR", "dateModified": "2026-12-27", "description": "《살까 말까 영수증》 v2의 데이터 출처·측정 주 2026-53·교차 분석 지표 계산식·API v2 사용 경로(34회)·빈 결과와 오류 처리·반응형 검증·AI 도구 사용 범위·라이선스를 투명하게 정리했습니다.", "isBasedOn": "https://www.genrank.com/ko-kr"}]}</script>
 </head>
 <body>
 
 <div class="issue-strip">
   <div class="wrap-wide">
     <span><b>출품작</b> · GENRANK.COM 개발·영상 공모전 2027</span>
-    <span class="strip-right">측정 주 <b>2026-53</b> · 2026-12-27 · 출처 GenRank.com</span>
+    <span class="strip-right">측정 주 <b>2026-53</b> · 2026-12-27 · 출처 <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a></span>
   </div>
 </div>
 <header class="site-header">
@@ -40,8 +41,12 @@
       <span class="wm-name">살까 말까 영수증</span><span class="wm-tag">NIAOFFICE</span>
     </a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="../index.html">5판 대결</a>
-      <a href="../compare/">분야 색인</a>
+      <a href="../index.html">홈</a>
+      <a href="../audit/">감사 리포트</a>
+      <a href="../sources/">출처 쏠림</a>
+      <a href="../brands/">브랜드 30</a>
+      <a href="../compare/">정산 비교</a>
+      <a href="../quiz/">5판 대결</a>
       <a href="../about/" aria-current="page">설명서</a>
     </nav>
   </div>
@@ -51,23 +56,65 @@
   <header class="page-head">
     <nav class="crumbs" aria-label="위치"><a href="../index.html">살까 말까 영수증</a><span class="sep">/</span><span>설명서</span></nav>
     <h1 class="page-title">이 영수증은<br>이렇게 찍힙니다.</h1>
-    <p class="page-dek">데이터 출처, 계산 방식, API 사용 경로, AI 도구 사용 범위를 숨김 없이 적었습니다.</p>
-    <p class="source-note"><span>측정 주 <b>2026-53</b> (2026-12-27)</span><span>방법론 <b>v7.2</b></span><span>수집 시각 <b>2026-12-27T02:54:45+09:00</b> KST</span></p>
+    <p class="page-dek">데이터 출처, 계산 방식, API 사용 경로, 빈 결과·오류 처리, 반응형 검증, AI 도구 사용 범위를 숨김 없이 적었습니다.</p>
+    <p class="source-note"><span>측정 주 <b>2026-53</b> (2026-12-27)</span><span>방법론 <b>v7.2</b></span><span>수집 시각 <b>2026-12-27T02:54:45+09:00</b> KST</span><span>출처: <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a></span></p>
   </header>
 
   <div class="prose">
     <h2>무엇을 하는 서비스인가</h2>
-    <p>《살까 말까 영수증》은 물건을 사기 전에 AI의 추천과 내 선택이 얼마나 다른지 확인하는 작은 웹 도구입니다. 다섯 분야에서 후보 세 개의 순위를 가린 채 하나씩 고르면, 마지막에 <b>열감지 영수증</b> 한 장이 인쇄됩니다. 영수증에는 내 선택의 실제 순위, 4주 언급 수, 점수, AI 1위와의 일치 여부, AI 일치율, 칭호가 찍힙니다.</p>
-    <p>별도로 621개 분야의 정적 페이지와 대표 브랜드 30곳의 상세 페이지를 제공합니다. 각 분야 페이지에서는 상위 후보 두 개를 골라 나란히 정산할 수 있습니다.</p>
-
-    <h2>숫자는 어디서 오나</h2>
-    <p>모든 순위·점수·언급 수·질문·출처는 <a class="ink-link" href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a>이 공개한 <b>API v2 한국어 인덱스</b>의 응답입니다. 이 사이트가 임의로 만들거나 추정한 순위는 없습니다.</p>
+    <p>《살까 말까 영수증》 v2는 GenRank.com이 매주 공개하는 AI 추천 순위를 <b>그대로 보여 주지 않고 교차 분석</b>해, “이 분야 1위를 그냥 사도 될까?”를 영수증 한 장으로 찍는 <b>AI 추천 쏠림·사각지대 감사소</b>입니다.</p>
     <ul>
-      <li><b>측정 주</b>: 2026-53 · 주 시작일 2026-12-27 (한국 시간 일요일 00:00 기준)</li>
-      <li><b>주간 측정</b>: 질문 2,939개 중 2,939개 완료 · 상태 completed · 방법론 v7.2</li>
-      <li><b>집계 창</b>: 한국어 주간 인덱스는 최근 4주. 순위·점수는 같은 분야·같은 주 안에서만 비교할 수 있습니다.</li>
-      <li><b>수집</b>: 2026-12-27T02:54:45+09:00 · 목록 4회 + 대표 후보 상세 30회 = <b>API 호출 34회</b> (요청 간 7초 간격, 당일 한도 100회 중 34회 사용)</li>
+      <li><b>결제·계약 직전 소비자</b> — 이 분야가 1위 독주(독식)인지, 2·3위까지 봐야 하는 박빙인지 1·2위 격차로 판정하고 다음 행동을 적어 줍니다.</li>
+      <li><b>1인 사업자·브랜드 담당자</b> — 우리 분야 AI 추천은 몇 개 매체 말만 베끼고 있는지, 어떤 경쟁자와 함께 묶여 나오는지 브랜드 30곳 감사 영수증으로 확인합니다.</li>
     </ul>
+    <p>첫 화면에서 분야·브랜드를 검색하거나, 바로 아래 실측 <b>감사 영수증 3장</b>(독식·박빙·출처 쏠림)을 읽고 <b>1·2위 정산</b>·<b>원본 출처</b>·<b>내 관심 전표 저장</b>·<b>PNG 영수증 저장</b>으로 이어집니다. 기존 5라운드 블라인드 대결은 <a class="ink-link" href="../quiz/">/quiz/</a> 보조 메뉴로 남겼고, 기존 공유 링크(<code>?p=01210</code>)도 그대로 동작합니다.</p>
+
+    <h2>데이터로 새로 찾은 사실</h2>
+    <ol><li><b>559개 분야 — 1·2위 격차는 0.04점부터 65.28점까지</b> 공개 분야 621개 중 1·2위를 모두 공개한 559개에서 격차를 계산했습니다. 중앙값 16.77%, 5% 미만 박빙 103개(18.4%), 40% 이상 독식 80개(14.3%). 1위가 2위의 3.34배인 에스테틱 및 피부관리샵과 차이 0.04점인 커피이 양 끝입니다.</li><li><b>세제 및 청소용품 — 4주 언급이 가장 많은데 1위는 아니다</b> 4주 언급은 커클랜드 울트라 클린이 22회로 이 분야 3곳 중 가장 많지만 순위는 3위(50.74점). 1위 액츠 퍼펙트 실내건조은 언급 15회입니다. 라면 및 간편식도 불닭볶음면 37회가 농심 신라면 35회보다 많지만 순위는 농심 신라면이 1위(120.23점 vs 116.46점).</li><li><b>상위 50개 도메인 58.63% — AI 6곳이 인용한 근거가 소수 도메인에 쏠려 있다</b> 전체 인용 응답 34,090건 가운데 상위 50개 도메인이 19,987건(58.63%). 1위 blog.naver.com이 5,386건으로 상위 50개 인용의 26.95%를 차지하고, 상위 5개 도메인을 합치면 61.21%입니다. 상위 10개는 71.58%, HHI 1,143.5 → 유효 도메인 8.7곳.</li><li><b>AI 6곳 — 같은 질문도 AI마다 베끼는 출처가 다르다</b> 네이버 AI 브리핑는 blog.naver.com가 50.64%, Gemini (3.5 Flash-Lite)는 youtube.com가 40.46%, ChatGPT (GPT-6 Luna)는 play.google.com가 29.21%, Claude (Haiku 5.5)는 news.jkn.co.kr가 16.13%. 각 AI별 상위 50개 공개 도메인에 잡힌 인용 기준입니다.</li><li><b>질문 1개 — 질문 1개가 256개 브랜드의 순위를 가른다</b> 질문이 1개뿐인데 순위가 공개된 분야가 9곳. 사교 활동은 질문 1개로 브랜드 256개가 줄을 서서 보드게임 카페(70.81점)와 방탈출(50.62점)이 갈렸습니다. 질문 1개당 브랜드 수는 사교 활동 256.0곳, 라이프 이벤트 및 경험 203.5곳.</li><li><b>59개 분야 — 대표 30곳 중 쿠팡만 59개 분야에 이름을 올렸다</b> 30곳 평균 7.8개. 2위 무신사 26개, 3위 알리익스프레스 20개. 쿠팡은 2개 분야에서 1위, 평균 순위 82.2위. 쿠팡와 알리익스프레스는 54개 답변에서 함께 언급되어 30곳 중 가장 강한 동반 언급 쌍입니다.</li></ol>
+
+    <h2>지표를 계산하는 방식</h2>
+    <table class="data-table">
+      <caption>격차·판정 라벨 · 이 서비스가 계산하며 GenRank.com의 평가가 아닙니다</caption>
+      <thead><tr><th>판정</th><th class="num">상대 격차 기준</th><th class="num">분야 수</th><th>뜻</th></tr></thead>
+      <tbody><tr><th><span class="verdict-chip v-concentration">독식</span></th><td class="num">40.0% 이상</td><td class="num">80개 (14.3%)</td><td>1위가 2위를 40% 이상 앞선 분야. 순위판에서는 1위 독주지만, 질문 수가 적으면 그 차이도 몇 개 질문에서 나온 것입니다.</td></tr><tr><th><span class="verdict-chip v-advantage">우세</span></th><td class="num">20.0% 이상</td><td class="num">162개 (29.0%)</td><td>1위가 2위를 20~40% 앞선 분야. 1위가 앞서지만 2위도 비교 후보로 남습니다.</td></tr><tr><th><span class="verdict-chip v-contest">경합</span></th><td class="num">5.0% 이상</td><td class="num">214개 (38.3%)</td><td>1·2위 격차가 5~20%인 분야. 점수만으로는 가격·후기 같은 다른 기준이 결정을 가릅니다.</td></tr><tr><th><span class="verdict-chip v-close">박빙</span></th><td class="num">0.0% 이상</td><td class="num">103개 (18.4%)</td><td>1·2위 격차가 5% 미만인 분야. 사실상 동점이라 2·3위까지 함께 비교해야 합니다.</td></tr></tbody>
+    </table>
+    <ul>
+      <li><b>1·2위 격차</b>: 1위 점수 − 2위 점수. <b>상대 격차(%)</b> = (1위 − 2위) ÷ 1위 × 100. <b>배수</b> = 1위 ÷ 2위.</li>
+      <li><b>삼파전</b>: 1·3위 격차 = (1위 − 3위) ÷ 1위 × 100이 5% 이내인 분야.</li>
+      <li><b>출처 점유율</b>: 도메인 인용 응답 ÷ 상위 50개 도메인 인용 응답 합(19,987건) × 100. <b>전체 비중</b>만 전체 인용 응답 합(34,090건)을 분모로 씁니다.</li>
+      <li><b>HHI</b> = Σ(점유율%²). <b>유효 도메인 수</b> = 10,000 ÷ HHI. 상위 50개 도메인 점유율만으로 계산했습니다.</li>
+      <li><b>AI별 출처 쏠림</b>: <code>sources.domains[].by_model</code>에서 각 AI가 상위 50개 도메인에 남긴 인용 응답만 합산해 1위 도메인 점유율과 HHI를 계산했습니다.</li>
+      <li><b>교차 분야 침투력</b>: 브랜드 overview의 <code>categories</code> 중 공개 분야 개수, 1위 횟수, 평균·최고·최저 순위.</li>
+      <li><b>언급과 순위 모순</b>: 같은 홈 분야 3곳의 4주 언급 수와 순위를 맞대어 “언급 최다인데 1위 아님 / 언급 열세인데 1위”를 표시했습니다.</li>
+      <li><b>5판 대결 AI 일치율</b>: 다섯 라운드 중 내 선택이 해당 분야 1위와 같았던 횟수 ÷ 5 × 100. 칭호는 5회 <b>AI 단골</b>·4회 <b>AI 단골 예비</b>·3회 <b>소신파</b>·2회 <b>반골</b>·0~1회 <b>반골의 제왕</b>입니다.</li>
+    </ul>
+    <blockquote>격차·비율·집중도·판정 라벨은 공개 수치로 이 서비스가 계산한 값입니다. GenRank.com이 매긴 점수·평가가 아닙니다.</blockquote>
+
+    <h2>데이터 출처·범위·한계</h2>
+    <p>GenRank.com API가 돌려준 622개 분야 가운데 공개 목록에서 분야 1개와 상위 브랜드 이름 2개를 단어 필터로 덜어 냈습니다. 그래서 이 사이트의 공개 분야는 621개, 그중 순위가 있는 분야는 560개, 1·2위를 모두 공개해 격차를 계산한 분야는 559개입니다. 원본 수치를 바꾼 것이 아니라 해당 항목을 싣지 않은 것입니다.</p>
+    <ul>
+      <li><b>측정 주 2026-53</b> · 주 시작일 2026-12-27 · 주간 측정 질문 2,939개 완료 · 방법론 v7.2 · 수집 2026-12-27T02:54:45+09:00 KST.</li>
+      <li><b>주간 측정 기록</b>: 12-27 2,939문항 · 12-20 2,938문항 · 12-13 2,929문항 · 12-06 2,929문항.</li>
+      <li>분야별 상위 후보와 점수는 <code>GET /categories</code> 응답의 상위 3개까지만 담겨 있습니다. 그 아래 순위는 각 페이지의 GenRank.com 원문에서 확인해야 합니다.</li>
+      <li>4주 언급 수·함께 언급된 이름·인용 출처·4주 추이·상위 질문은 <code>GET /entities/{id}/overview</code>로 수집한 대표 후보 30곳에만 있습니다.</li>
+      <li>출처 응답은 <code>/sources</code>의 <code>types</code> 합계 34,090건(전체 유형)과 <code>domains</code> 상위 50개 도메인 합 19,987건(58.63%)을 구분해 표시합니다. 상위 50개 밖 도메인은 응답에 없습니다.</li>
+      <li>분야 질문 수는 레벨별로 합산 구조가 달라 서로 더하지 않았습니다. 레벨1 12개 분야의 질문 합계(2,939)가 이번 주 측정 질문 2,939개와 같고, 레벨3 469개 분야의 질문 합계는 2,483개입니다.</li>
+      <li>4주 추이 점은 각 주에 API가 돌려준 방법론 버전을 그대로 담았습니다. 같은 분야·같은 측정 주 안에서만 비교할 수 있습니다.</li>
+      <li>이 사이트는 2026-12-27T02:54:45+09:00에 수집한 스냅샷으로 만든 정적 페이지입니다. GenRank.com의 다음 측정 주가 공개되면 저장소의 <code>refresh-data.yml</code> 워크플로가 <code>analyze_insights.py</code>와 <code>build_site.py</code>를 실행해 다시 발행합니다.</li>
+    </ul>
+
+    <h2>사용한 GenRank.com API v2 경로</h2>
+    <div class="api-list"><span class="comment"># 주간 측정 완료 여부·측정 주 확인</span>
+GET /api/v2/runs?language=ko
+<span class="comment"># 622개 분야와 분야별 상위 3개 (점수 포함)</span>
+GET /api/v2/categories?language=ko&amp;limit=1000
+<span class="comment"># 이번 주 전체 인용 출처 통계 (유형별·도메인 상위 50개·AI별)</span>
+GET /api/v2/sources?language=ko
+<span class="comment"># AI 6곳 패널과 가중치</span>
+GET /api/v2/models?language=ko
+<span class="comment"># 대표 후보 30곳 상세: 분야별 순위·함께 언급된 이름·인용 출처·4주 추이</span>
+GET /api/v2/entities/{id}/overview?language=ko</div>
+    <p><b>API 호출 34회</b>(목록 4회 + 대표 후보 상세 30회)로 받은 스냅샷을 사용했습니다. v2 대개편의 교차 분석은 같은 스냅샷을 다시 계산한 것으로 <b>추가 API 호출 0회</b>입니다. API 키는 수집 스크립트가 실행될 때 환경 변수로만 받고 저장소·브라우저·화면 어디에도 남기지 않습니다.</p>
 
     <table class="data-table">
       <caption>측정 패널 — AI 서비스 6곳과 가중치 (2026-53)</caption>
@@ -81,58 +128,39 @@
 </tbody>
     </table>
 
-    <table class="data-table">
-      <caption>이번 주 한국어 인덱스에서 가장 많이 인용된 출처 상위 8개 (전체 출처 기준)</caption>
-      <thead><tr><th>출처</th><th>유형</th><th class="num">인용 답변</th><th class="num">질문</th></tr></thead>
-      <tbody><tr><th>blog.naver.com</th><td>포털</td><td class="num">5,386</td><td class="num">2,806</td></tr>
-<tr><th>youtube.com</th><td>소셜</td><td class="num">3,051</td><td class="num">2,129</td></tr>
-<tr><th>genrank.com</th><td>그 외</td><td class="num">1,960</td><td class="num">1,659</td></tr>
-<tr><th>product.shopping.naver.com</th><td>쇼핑</td><td class="num">961</td><td class="num">961</td></tr>
-<tr><th>reddit.com</th><td>커뮤니티</td><td class="num">876</td><td class="num">713</td></tr>
-<tr><th>namu.wiki</th><td>참고 자료</td><td class="num">494</td><td class="num">370</td></tr>
-<tr><th>brunch.co.kr</th><td>포털</td><td class="num">421</td><td class="num">368</td></tr>
-<tr><th>cafe.naver.com</th><td>커뮤니티</td><td class="num">406</td><td class="num">368</td></tr>
-</tbody>
-    </table>
+    <h2>빈 결과·오류·차단 처리</h2>
+    <p>정적 사이트이지만 검색·비교·저장·PNG 내보내기에서 실패하거나 빈 결과가 나올 때 화면에 영수증 모양의 한국어 안내를 띄웁니다. 모두 HTML과 JS에 명시돼 있습니다.</p>
+    <div class="table-scroll"><table class="data-table">
+      <caption>예외 상황과 안내 위치</caption>
+      <thead><tr><th>상황</th><th>화면 안내</th><th>구현 위치</th></tr></thead>
+      <tbody>
+        <tr><th>검색 결과 0건</th><td>‘이 이름의 영수증은 없습니다’ + 전체 리포트·색인 링크</td><td><code>#searchEmpty</code> · <code>home.js</code></td></tr>
+        <tr><th>없는 <code>?c=</code> 분야</th><td>‘…분야를 찾지 못했습니다’ + 홈·검색 안내</td><td><code>#linkError</code> · <code>home.js</code></td></tr>
+        <tr><th>잘못된 <code>?p=</code> 공유 링크</th><td>‘공유 링크의 선택값을 읽지 못했습니다’ 후 새 대결 안내 / 유효한 <code>?p=</code>는 <code>/quiz/?p=</code>로 연결</td><td><code>#linkError</code> · <code>home.js</code>, <code>#quizLinkError</code> · <code>app.js</code></td></tr>
+        <tr><th>없는 <code>#cat=</code> 비교 분야</th><td>‘그런 분야는 없습니다’ + 검색·리포트 링크</td><td><code>compare.js</code> 빈 상태 패널</td></tr>
+        <tr><th>데이터 파일 로드 실패</th><td>‘데이터 파일을 불러오지 못했습니다’ + 정적 리포트 링크</td><td><code>#dataError</code>·<code>#compareDataError</code>·<code>#quizDataError</code></td></tr>
+        <tr><th>localStorage 차단</th><td>‘저장소가 막혀 있어 전표를 남길 수 없습니다’</td><td><code>#storageError</code>·<code>#compareStorageError</code> · <code>home.js</code>·<code>compare.js</code></td></tr>
+        <tr><th>PNG 저장 실패</th><td>‘이미지 저장에 실패했습니다. 새로고침 후 다시 시도해 주세요’</td><td><code>#saveStatus</code> · <code>home.js</code>·<code>app.js</code></td></tr>
+        <tr><th>순위 없는 분야(61곳)·상위 일부 비공개(1곳)</th><td>영수증 스타일 ‘공개 순위 없음’·‘격차 미계산’ 안내</td><td>분야 페이지 <code>.empty-receipt</code></td></tr>
+        <tr><th>없는 주소</th><td>‘영수증을 찾지 못했습니다’ + 첫 화면·색인 링크</td><td><code>404.html</code></td></tr>
+      </tbody>
+    </table></div>
 
-    <h2>사용한 GenRank.com API v2 경로</h2>
-    <div class="api-list"><span class="comment"># 주간 측정 완료 여부·측정 주 확인</span>
-GET /api/v2/runs?language=ko
-<span class="comment"># 622개 분야와 분야별 상위 3개 (점수 포함)</span>
-GET /api/v2/categories?language=ko&amp;limit=1000
-<span class="comment"># 이번 주 전체 인용 출처 통계</span>
-GET /api/v2/sources?language=ko
-<span class="comment"># AI 6곳 패널과 가중치</span>
-GET /api/v2/models?language=ko
-<span class="comment"># 대표 후보 30곳 상세: 분야별 순위·함께 언급된 이름·인용 출처·4주 추이</span>
-GET /api/v2/entities/{id}/overview?language=ko</div>
-    <p>API 키는 수집 스크립트가 실행될 때 환경 변수로만 받고, 저장소·브라우저·화면 어디에도 남기지 않습니다. 정적 사이트에는 수집된 공개 데이터만 들어갑니다.</p>
-
-    <h2>이 서비스가 직접 계산하는 것</h2>
+    <h2>모바일·반응형·디자인 검증</h2>
+    <p>1280×800 데스크톱과 390×844 휴대폰(터치·모바일 뷰포트)에서 Playwright(Chromium)로 실제 화면을 캡처해 확인했습니다. <b>콘솔 오류 0건, 페이지 오류 0건, 가로 넘침 0px</b>이며 히어로 문장 <code>.pen</code> 밑줄과 다음 줄 사이 간격도 음수가 아닌지 픽셀로 측정했습니다. 결과는 <code>screenshots_v2/visual_report_v2.json</code>과 스크린샷 <code>screenshots_v2/01-home-desktop-1280.png</code>·<code>02-audit-desktop-1280.png</code>·<code>03-sources-desktop-1280.png</code>·<code>04-category-desktop-1280.png</code>·<code>05-compare-desktop-1280.png</code>·<code>06-home-mobile-390.png</code>·<code>07-audit-mobile-390.png</code>에 남겼습니다.</p>
     <ul>
-      <li><b>AI 일치율</b>: 다섯 라운드 중 내 선택이 해당 분야 GenRank.com 1위와 같았던 횟수 ÷ 5 × 100. 예를 들어 3번 같으면 60%입니다.</li>
-      <li><b>칭호</b>: 5번 일치 <b>AI 단골</b> · 4번 <b>AI 단골 예비</b> · 3번 <b>소신파</b> · 2번 <b>반골</b> · 0~1번 <b>반골의 제왕</b>.</li>
-      <li><b>평균 선택 순위</b>: 다섯 번 고른 이름의 해당 분야 순위 평균.</li>
-      <li><b>두 후보 정산</b>: 같은 분야·같은 측정 주의 두 후보 점수차와 순위·4주 언급 수를 나란히 표시. 점수차가 큰 쪽의 비율 3% 이내면 “사실상 동점”으로 표시합니다.</li>
-    </ul>
-    <blockquote>AI 일치율과 칭호는 이 서비스의 놀이 규칙입니다. GenRank.com이 매긴 점수나 평가가 아닙니다.</blockquote>
-
-    <h2>데이터 범위와 한계</h2>
-    <p>GenRank.com API가 돌려준 622개 분야 가운데 공개 목록에서 분야 1개와 상위 브랜드 이름 2개를 민감어 필터로 덜어 냈습니다. 그래서 이 사이트의 공개 분야는 621개, 그중 순위가 있는 분야는 560개입니다. 원본 수치를 바꾼 것이 아니라 해당 항목을 싣지 않은 것입니다.</p>
-    <ul>
-      <li>분야별 상위 후보와 점수는 <code>GET /categories</code>의 응답을 그대로 씁니다. 이 응답은 분야마다 상위 3개까지만 담고 있어, 그 아래 순위는 각 페이지의 GenRank.com 원문에서 확인해야 합니다.</li>
-      <li>4주 언급 수·함께 언급된 이름·인용 출처·4주 추이·상위 질문은 <code>GET /entities/{id}/overview</code>로 수집한 대표 후보 30곳에만 있습니다. 그 밖의 후보 카드에는 “4주 언급 —”으로 표시합니다.</li>
-      <li>사이트는 2026-12-27T02:54:45+09:00에 수집한 스냅샷으로 만든 <b>정적 페이지</b>입니다. GenRank.com의 다음 측정 주가 공개되면 <code>.github/workflows/refresh-data.yml</code>이 새 데이터를 받아 다시 발행합니다.</li>
-      <li>이미지 저장(PNG)과 링크 공유는 브라우저 안에서만 이뤄지며, 사용자가 고른 값이 서버로 전송되지 않습니다.</li>
+      <li>CSS 브레이크포인트: 980px 이하 1열, 620px 이하 모바일 글자·간격 축소, 380px 이하 메뉴 간격 축소. 넓은 표는 <code>.table-scroll</code> 안에서만 가로 스크롤되어 페이지 자체는 넘치지 않습니다.</li>
+      <li>디자인: 책상(#EAE6DF) 위 영수증 용지(#FAF8F3), 먹색(#1A1A18), 적색 도장(#B83227), 청색 볼펜 밑줄(#1F4A85)만 사용했습니다. 보라·파란 그라데이션, 반투명 유리 상자, 이모지, 상투어는 쓰지 않았습니다.</li>
+      <li>접근성: 결과·검색·저장 상태에 <code>aria-live</code>, 장식용 막대에 <code>aria-hidden</code>, 폼 컨트롤에 <code>label</code>, <code>prefers-reduced-motion</code>에서 인쇄 애니메이션 해제.</li>
     </ul>
 
     <h2>AI 도구 사용 범위</h2>
-    <p>이 출품작은 <b>NIAOFFICE</b>가 만들었고, 아이디어 정리·코드 구조 초안·화면 문구·디자인 검수에 Pickle AI 비서의 도움을 받았습니다. GenRank.com 순위·점수·언급 수·질문·출처는 100% API 응답 원문이며, AI가 새로 지어낸 수치나 후보는 없습니다.</p>
-    <p>공유 카드 이미지(1200×630)는 생성형 이미지 모델이 아니라 Python Pillow 코드로 직접 그렸고, 화면의 글꼴은 무료 웹폰트(Noto Serif KR, IBM Plex Sans KR, IBM Plex Mono)를 씁니다.</p>
+    <p>이 출품작은 <b>NIAOFFICE</b>가 만들었고, 아이디어 정리·코드 구조 초안·화면 문구·디자인 검수에 Pickle AI 비서의 도움을 받았습니다. GenRank.com 순위·점수·언급·질문·출처는 100% API 응답 원문이며, AI가 새로 지어낸 수치나 후보는 없습니다. 교차 분석 수치는 <code>scripts/analyze_insights.py</code>가 같은 스냅샷에서 결정적으로 계산합니다.</p>
+    <p>공유 카드 이미지(1200×630)는 생성형 이미지 모델이 아니라 Python Pillow 코드로 그렸고, 화면 글꼴은 무료 웹폰트(Noto Serif KR, IBM Plex Sans KR, IBM Plex Mono)를 씁니다.</p>
 
     <h2>출처 표기와 라이선스</h2>
-    <p>GenRank.com Data(공개 순위·점수·API 응답)는 GenRank.com 이용약관 제3조에 따라 출처를 표기해 조회·연구·교육·분석·자체 서비스에 활용할 수 있습니다. 이 사이트는 수치를 바꾸거나 재가중하지 않고, GenRank.com이 이 서비스를 보증한다고 주장하지 않습니다.</p>
-    <p><b>Source: GenRank.com</b> · 데이터 및 API 문서: <a class="ink-link" href="https://www.genrank.com/api/v2/docs.md" target="_blank" rel="noopener">genrank.com/api/v2/docs.md</a> · 제작: NIAOFFICE · 2027 GenRank.com 개발·영상 공모전 출품작.</p>
+    <p>GenRank.com Data(공개 순위·점수·API 응답)는 GenRank.com 이용약관 제3조에 따라 출처를 표기해 조회·연구·교육·분석·자체 서비스에 활용할 수 있습니다. 이 사이트는 원본 수치를 바꾸거나 재가중하지 않고, GenRank.com이 이 서비스를 보증한다고 주장하지 않습니다.</p>
+    <p><b>Source: GenRank.com</b> · 데이터 및 API 문서: <a class="ink-link" href="https://www.genrank.com/api/v2/docs.md" target="_blank" rel="noopener">genrank.com/api/v2/docs.md</a> · 출처 인덱스: <a class="ink-link" href="https://www.genrank.com/ko-kr/sources" target="_blank" rel="noopener">genrank.com/ko-kr/sources</a> · 제작: NIAOFFICE · 2027 GenRank.com 개발·영상 공모전 출품작.</p>
   </div>
 </main>
 
@@ -141,17 +169,21 @@ GET /api/v2/entities/{id}/overview?language=ko</div>
     <div class="footer-grid">
       <div>
         <div class="footer-brand">살까 말까 영수증</div>
-        <p class="footer-note">내 돈 쓰기 전, AI가 1등이라던 이름과 내 선택을 한 장의 열감지 영수증으로 정산합니다. 
-        데이터 출처 <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · 측정 주 2026-53 (2026-12-27) · 방법론 v7.2</p>
+        <p class="footer-note">AI 추천 1·2위 격차와 인용 출처 쏠림을 감사 영수증 한 장에 찍습니다.
+        데이터 출처 <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a> · 측정 주 2026-53 (2026-12-27) · 방법론 v7.2</p>
       </div>
       <nav class="footer-links" aria-label="바닥글 메뉴">
-        <a href="../index.html">5판 대결</a>
-        <a href="../compare/">분야 색인</a>
+        <a href="../index.html">홈</a>
+        <a href="../audit/">감사 리포트</a>
+        <a href="../sources/">출처 쏠림</a>
+        <a href="../brands/">브랜드 30</a>
+        <a href="../compare/">정산 비교</a>
+        <a href="../quiz/">5판 대결</a>
         <a href="../about/">설명서</a>
         <a href="https://www.genrank.com/api/v2/docs.md" target="_blank" rel="noopener">GenRank API v2 문서</a>
       </nav>
     </div>
-    <p class="footer-note">이 서비스는 GenRank.com과 제휴·후원 관계가 없는 독립 출품작입니다. AI 일치율과 칭호는 사용자의 선택과 GenRank.com 1위를 비교해 이 서비스가 계산한 값이며, GenRank.com의 점수가 아닙니다. 제작: NIAOFFICE.</p>
+    <p class="footer-note">이 서비스는 GenRank.com과 제휴·후원 관계가 없는 독립 출품작입니다. 격차·비율·집중도·판정 라벨은 공개 수치로 이 서비스가 계산한 값이며 GenRank.com의 점수·평가가 아닙니다. 순위·점수·언급·출처는 API 응답 원문입니다. 제작: NIAOFFICE.</p>
   </div>
 </footer>
 
